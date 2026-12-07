@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 396" width="900" height="396" role="img" aria-labelledby="t d">
   <title id="t">Mahmoud Elaskare: AI platform engineering stack</title>
-  <desc id="d">Three layers of AI platform work on top of a foundation in integration and distributed systems: inference serving at the edge, agents and tool protocols, retrieval and evaluation.</desc>
+  <desc id="d">Three layers of AI platform work: inference serving at the edge, agents and tool protocols, retrieval and evaluation. They sit on nine years of enterprise integration: API integrations, payload mapping, API gateways and reverse proxies, IT service management and system design.</desc>
   <style>
     .card { fill: #f6f8fa; stroke: #d0d7de; }
     .base { fill: #eaeef2; stroke: #d0d7de; }
@@ -45,8 +45,9 @@
   <text class="k" x="2" y="286">ON A FOUNDATION OF</text>
 
   <!-- Foundation -->
-  <rect class="base" x="0.5" y="296.5" width="899" height="72" rx="8"/>
-  <rect class="a4" x="0.5" y="296.5" width="6" height="72" rx="3"/>
-  <text class="h" x="24" y="325">9 years of integration and distributed systems</text>
-  <text class="p" x="24" y="350">Python · Go · Rust · Kafka · NATS · gRPC · Postgres · ClickHouse · GCP · AWS · Kubernetes · Terraform</text>
+  <rect class="base" x="0.5" y="296.5" width="899" height="96" rx="8"/>
+  <rect class="a4" x="0.5" y="296.5" width="6" height="96" rx="3"/>
+  <text class="h" x="24" y="325">9 years of enterprise integration and distributed systems</text>
+  <text class="p" x="24" y="350">Enterprise API integrations · payload mapping · API gateways, proxies and reverse proxies · IT service management · system design</text>
+  <text class="p" x="24" y="372">Python · Go · Rust · Kafka · NATS · gRPC · Postgres · ClickHouse · GCP · AWS · Kubernetes · Terraform</text>
 </svg>

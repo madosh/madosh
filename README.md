@@ -1,10 +1,10 @@
 # Mahmoud Elaskare
 
-Software engineer, 9 years in integration and distributed systems, focused on AI for the last three.
+Software engineer, 9 years in enterprise integration and distributed systems, focused on AI for the last three.
 In production: a RAG assistant with about 35% ticket deflection, MCP gateways, and a Kafka-based LLM inference pipeline.
 Now building model serving at the edge.
 
-![AI platform stack: edge inference serving, agents and tool protocols, retrieval and evaluation, on integration and distributed systems](assets/stack.svg)
+![AI platform stack: edge inference serving, agents and tool protocols, retrieval and evaluation, on nine years of enterprise integration](assets/stack.svg)
 
 ## Flagship projects
 
@@ -13,6 +13,17 @@ Now building model serving at the edge.
 - **[toolbench-x](https://github.com/madosh/toolbench-x)**: reproducible benchmark of UTCP vs MCP as tool-calling transports, on one machine, over simulated networks and over real HTTPS between regions, with all raw data.
 - **[query-adaptive-hybrid-search](https://github.com/madosh/query-adaptive-hybrid-search)**: unofficial PyTorch implementation of Query-Adaptive Hybrid Search (Posokhov et al., 2026). Per-query BM25/dense fusion weights, evaluated on MLDR and MIRACL.
 - **[MCP-ITSM](https://github.com/madosh/MCP-ITSM)**: MCP server (spec 2025-11-25) that puts one ticket interface in front of several ITSM systems: 7 tools with read-only/destructive safety annotations, 4 resources, 3 prompts. Live ServiceNow adapter; Jira, Zendesk, Ivanti and Cherwell run on a mock store. Express bridge and React monitoring dashboard.
+
+## Before AI
+
+Six years connecting enterprise systems:
+
+- API integrations between enterprise systems, with payload mapping and data alignment between them.
+- API gateways, proxies and reverse proxies in front of internal and partner services.
+- IT service management platforms and the integrations around them.
+- System design for how those systems fit together.
+
+The AI work above grows out of it: MCP and A2A are integration contracts, and a model-serving control plane is a gateway with deployment state.
 
 ## Stack
 
