@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" role="img" aria-labelledby="t d">
+  <title id="t">Mahmoud Elaskare: AI platform engineering stack</title>
+  <desc id="d">Three layers of AI platform work on top of a foundation in integration and distributed systems: inference serving at the edge, agents and tool protocols, retrieval and evaluation.</desc>
+  <style>
+    .card { fill: #f6f8fa; stroke: #d0d7de; }
+    .base { fill: #eaeef2; stroke: #d0d7de; }
+    .h { font: 600 16px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .p { font: 400 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+    .r { font: 500 12.5px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; text-anchor: end; }
+    .a1 { fill: #0f766e; } .a2 { fill: #4f46e5; } .a3 { fill: #b45309; } .a4 { fill: #57606a; }
+    .k { font: 600 11px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 1.2px; fill: #6e7781; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #30363d; }
+      .base { fill: #1c2128; stroke: #30363d; }
+      .h { fill: #e6edf3; }
+      .p { fill: #9198a1; }
+      .a1 { fill: #2dd4bf; } .a2 { fill: #a5b4fc; } .a3 { fill: #fbbf24; } .a4 { fill: #9198a1; }
+      .k { fill: #7d8590; }
+    }
+  </style>
+
+  <text class="k" x="2" y="12">WHAT I BUILD</text>
+
+  <!-- Layer 1 -->
+  <rect class="card" x="0.5" y="22.5" width="899" height="72" rx="8"/>
+  <rect class="a1" x="0.5" y="22.5" width="6" height="72" rx="3"/>
+  <text class="h" x="24" y="51">Inference serving at the edge</text>
+  <text class="r a1" x="880" y="51">EDGE-LLM</text>
+  <text class="p" x="24" y="76">Go control plane · Rust edge agents · LiteRT-LM and Ollama · per-device mTLS · canary rollout and rollback</text>
+
+  <!-- Layer 2 -->
+  <rect class="card" x="0.5" y="104.5" width="899" height="72" rx="8"/>
+  <rect class="a2" x="0.5" y="104.5" width="6" height="72" rx="3"/>
+  <text class="h" x="24" y="133">Agents and tool protocols</text>
+  <text class="r a2" x="880" y="133">MCP-ITSM · toolbench-x</text>
+  <text class="p" x="24" y="158">MCP servers and gateways · A2A · human-in-the-loop approval gates · UTCP vs MCP latency benchmarks</text>
+
+  <!-- Layer 3 -->
+  <rect class="card" x="0.5" y="186.5" width="899" height="72" rx="8"/>
+  <rect class="a3" x="0.5" y="186.5" width="6" height="72" rx="3"/>
+  <text class="h" x="24" y="215">Retrieval and evaluation</text>
+  <text class="r a3" x="880" y="215">ai-integration-sandbox · query-adaptive-hybrid-search</text>
+  <text class="p" x="24" y="240">Hybrid RAG: BM25 + dense + fusion + rerank · per-query adaptive fusion · evals that gate CI</text>
+
+  <text class="k" x="2" y="286">ON A FOUNDATION OF</text>
+
+  <!-- Foundation -->
+  <rect class="base" x="0.5" y="296.5" width="899" height="72" rx="8"/>
+  <rect class="a4" x="0.5" y="296.5" width="6" height="72" rx="3"/>
+  <text class="h" x="24" y="325">9 years of integration and distributed systems</text>
+  <text class="p" x="24" y="350">Python · Go · Rust · Kafka · NATS · gRPC · Postgres · ClickHouse · GCP · AWS · Kubernetes · Terraform</text>
+</svg>

@@ -4,6 +4,8 @@ Software engineer, 9 years in integration and distributed systems, focused on AI
 In production: a RAG assistant with about 35% ticket deflection, MCP gateways, and a Kafka-based LLM inference pipeline.
 Now building model serving at the edge.
 
+![AI platform stack: edge inference serving, agents and tool protocols, retrieval and evaluation, on integration and distributed systems](assets/stack.svg)
+
 ## Flagship projects
 
 - **[EDGE-LLM](https://github.com/madosh/EDGE-LLM)**: Go control plane and Rust edge agents that deploy and serve models through LiteRT-LM or Ollama. Per-device mTLS identity, canary rollout and rollback. Load test: 1,000 agents, each with its own certificate, 0 errors, heartbeat p50 11 ms; one deployment reached all of them in 10.7 s.
